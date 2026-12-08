@@ -4,8 +4,6 @@
 
 This repository contains the prototype implementation of **Universal Channel Rebalancing (UCRb)**: the zero-knowledge circuits and the on-chain verifier contracts used to evaluate the protocol.
 
-📄 **Paper:** *Universal Channel Rebalancing: Flexible Coin Shifting in Payment Channel Networks*, IACR ePrint [2025/1023](https://eprint.iacr.org/2025/1023)
-
 ---
 
 ## Overview
