@@ -198,22 +198,6 @@ The tests check single and batch Schnorr verification and the `coinDeposit` func
 
 ---
 
-## Citation
-
-If you use this code, please cite:
-
-```bibtex
-@misc{ucrb2025,
-  author       = {Stefan Dziembowski and Shahriar Ebrahimi and Omkar Gavhane and Susil Kumar Mohanty},
-  title        = {Universal Channel Rebalancing: Flexible Coin Shifting in Payment Channel Networks},
-  howpublished = {Cryptology {ePrint} Archive, Paper 2025/1023},
-  year         = {2025},
-  url          = {https://eprint.iacr.org/2025/1023}
-}
-```
-
----
-
 ## Disclaimer
 
 This is an **academic research prototype**. It has not been audited and must not be used with real funds. The keys and signatures in `samples/` and `src/` are test values only.
